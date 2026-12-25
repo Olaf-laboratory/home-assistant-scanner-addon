@@ -1,0 +1,52 @@
+name: OLAF – Scanner
+version: "1.0.0"
+slug: olaf_scanner
+description: Scan from your network printer/scanner to PDF in Home Assistant – one tap, flatbed or feeder, optional copy to a NAS.
+url: https://github.com/Olaf-laboratory/home-assistant-scanner-addon
+arch:
+  - amd64
+  - aarch64
+init: false
+startup: application
+boot: auto
+ingress: true
+ingress_port: 8399
+panel_icon: mdi:scanner
+panel_title: Scanner
+homeassistant_api: true
+map:
+  - media:rw
+options:
+  scanner_ip: ""
+  device: ""
+  default_mode: Color
+  default_resolution: 300
+  paper_size: A4
+  keep_days: 30
+  output_folder: scans
+  timezone: Europe/London
+  nas_enabled: false
+  nas_host: ""
+  nas_share: ""
+  nas_folder: scans
+  nas_user: ""
+  nas_password: ""
+  nas_power_switch: ""
+  nas_off_minutes: 2
+schema:
+  scanner_ip: str?
+  device: str?
+  default_mode: list(Color|Gray|Lineart)
+  default_resolution: list(75|100|150|200|300|600|1200)
+  paper_size: list(A4|Letter|Legal)
+  keep_days: int(0,3650)
+  output_folder: match(^[A-Za-z0-9_-]+$)
+  timezone: str
+  nas_enabled: bool
+  nas_host: str?
+  nas_share: str?
+  nas_folder: str?
+  nas_user: str?
+  nas_password: password?
+  nas_power_switch: str?
+  nas_off_minutes: int(0,120)

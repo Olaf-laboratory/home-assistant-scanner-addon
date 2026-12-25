@@ -1,0 +1,6 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="512" height="512" viewBox="0 0 512 512">
+<rect width="512" height="512" rx="110" fill="#0d1b2a"/>
+<path d="M120 205 L256 110 L392 205" fill="none" stroke="#ff9800" stroke-width="26" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="256" y="350" text-anchor="middle" font-family="DejaVu Sans" font-weight="bold" font-size="150" fill="#fff" letter-spacing="4">OLAF</text>
+<rect x="96" y="390" width="320" height="18" rx="9" fill="#03a9f4"/>
+</svg>
