@@ -1,4 +1,4 @@
-<p align="center"><img src="docs/olaf-logo.png" width="120" alt="OLAF"></p>
+<p align="center"><img src="docs/scanner-icon.png" width="120" alt="OLAF – Scanner"></p>
 
 # 🖨️ OLAF – Scanner for Home Assistant
 

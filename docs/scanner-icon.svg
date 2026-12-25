@@ -1,0 +1,17 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="512" height="512" viewBox="0 0 512 512">
+<rect width="512" height="512" rx="110" fill="#0d1b2a"/>
+<path d="M150 150 L256 78 L362 150" fill="none" stroke="#ff9800" stroke-width="24" stroke-linecap="round" stroke-linejoin="round"/>
+<!-- paper coming out of the lid -->
+<path d="M190 236 L206 168 L326 168 L342 236 Z" fill="#ffffff"/>
+<rect x="222" y="186" width="88" height="8" rx="4" fill="#90a4ae"/>
+<rect x="218" y="204" width="96" height="8" rx="4" fill="#90a4ae"/>
+<!-- lid -->
+<rect x="112" y="228" width="288" height="34" rx="12" fill="#cfd8dc"/>
+<!-- body -->
+<rect x="96" y="262" width="320" height="104" rx="22" fill="#eceff1"/>
+<!-- scan light -->
+<rect x="128" y="290" width="256" height="14" rx="7" fill="#03a9f4"/>
+<circle cx="370" cy="336" r="10" fill="#43a047"/>
+<rect x="128" y="328" width="150" height="14" rx="7" fill="#b0bec5"/>
+<text x="256" y="446" text-anchor="middle" font-family="DejaVu Sans" font-weight="bold" font-size="66" fill="#fff" letter-spacing="3">OLAF</text>
+</svg>

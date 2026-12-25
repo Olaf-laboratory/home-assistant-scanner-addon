@@ -1,5 +1,5 @@
 name: OLAF – Scanner
-version: "1.0.0"
+version: "1.0.1"
 slug: olaf_scanner
 description: Scan from your network printer/scanner to PDF in Home Assistant – one tap, flatbed or feeder, optional copy to a NAS.
 url: https://github.com/Olaf-laboratory/home-assistant-scanner-addon
